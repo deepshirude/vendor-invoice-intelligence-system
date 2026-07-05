@@ -219,12 +219,3 @@ streamlit run app.py
 
 ---
 
-# 👨‍💻 Author
-
-**Deep Shirude**
-
-Electronics & Telecommunication Engineering
-
-Pune Institute of Computer Technology (PICT)
-
-Interested in Machine Learning, Data Analytics and Backend Development.
